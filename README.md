@@ -11,7 +11,7 @@ Repository contoh untuk Modul Kerja Tim dengan GitHub Desktop, mata kuliah Pemro
 
 ## Fitur
 
-- (belum ada)
+- Data lapangan: kode, nama, jenis, dan tarif per jam.
 
 ## Cara Menjalankan
 

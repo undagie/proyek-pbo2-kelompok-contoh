@@ -11,7 +11,7 @@ Repository contoh untuk Modul Kerja Tim dengan GitHub Desktop, mata kuliah Pemro
 
 ## Fitur
 
-- (belum ada)
+- Data pelanggan: nama dan nomor HP.
 
 ## Cara Menjalankan
 
